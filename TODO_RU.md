@@ -66,4 +66,4 @@
 - [FEATURE] Версия для MacOS
 - [FEATURE] Клиент для Android
 - [FEATURE] Клиент для iOS
-- [FEATURE] Unit-тесты
+- [FEATURE] ~~Unit-тесты~~
